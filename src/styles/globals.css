@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 131, 24, 67;
+  --background-start-rgb: 253, 242, 248;
+  --background-end-rgb: 255, 255, 255;
+  
+  --primary: #EC4899;
+  --secondary: #F472B6;
+  --cta: #F97316;
+  --bg-soft: #FDF2F8;
+  --text-main: #831843;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
